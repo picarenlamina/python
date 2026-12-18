@@ -1,3 +1,4 @@
+#creacion fichero lectura y añadir contenido
 with open("/home/fernandodomin.ruiz/python/ficheros/hello.txt", "w") as file:
     file.write("Hello, Python Files!")
     file.write("\nFile operations are awesome!")

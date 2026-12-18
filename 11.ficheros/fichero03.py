@@ -1,4 +1,5 @@
 
+# lectura de un fichero y mostrar lineas que contengan la palabra ERROR
 
 
 with open("/home/fernandodomin.ruiz/python/ficheros/syslog", "r") as file:

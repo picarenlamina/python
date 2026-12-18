@@ -1,4 +1,5 @@
 
+# abrir un fichero y mostrar lineas que contengan la palabra ERROR y la fecha de hoy
 from datetime import datetime
 
 # Obtenemos la fecha de hoy en formato "2026-12-17"

@@ -1,5 +1,5 @@
 
-
+# Actualizar el puerto SSH en el archivo de configuración sshd_config
 ruta_conf = "/home/fernandodomin.ruiz/python/ficheros/sshd_config"
 nuevo_puerto = input("dame numero de puerto")
 
